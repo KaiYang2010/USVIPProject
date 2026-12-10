@@ -589,8 +589,19 @@ footer a {
     color: #d7b875;
 }
 
+#source {
+    background-color: #263746;
+    color: #f3eee3;
+    padding: 100px 10%;
+}
 
-#government {
+#source h2,
+#source h3,
+#source h4 {
+    color: #d7b875;
+}
+
+#government, #conclusion {
     background-color: #e5dccb;
     color: #222a32;
     padding: 100px 10%;
@@ -604,18 +615,19 @@ footer a {
 }
 
 #legacy h2,
-#legacy h3 {
+#legacy h3,
+#pro h3 {
     color: #d7b875;
 }
 
 
-#source {
+#pro {
     background-color: #f3eee3;
     color: #222a32;
     padding: 100px 10%;
 }
 
-#source h2 {
+#pro h2 {
     color: #17232e;
 }
 
@@ -775,4 +787,56 @@ body.timeline-page {
         font-size: 14px;
     }
 
+}
+
+.pro-table-container {
+    margin-top: 40px;
+    overflow-x: auto;
+    border: 1px solid #d7b875;
+}
+
+.pro-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.pro-table th {
+    background-color: #17232e;
+    color: #d7b875;
+    padding: 22px;
+    text-align: left;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+}
+
+.pro-table td {
+    padding: 25px;
+    width: 50%;
+    border-bottom: 1px solid #d6cbb9;
+    vertical-align: top;
+}
+
+.pro-table td:first-child {
+    border-right: 1px solid #d6cbb9;
+}
+
+.pro-table tr:nth-child(even) {
+    background-color: #e5dccb;
+}
+
+
+
+@media (max-width: 600px) {
+    .pro-table th {
+        font-size: 19px;
+        padding: 15px;
+    }
+
+    .pro-table td {
+        padding: 15px;
+        font-size: 13px;
+        min-width: 180px;
+    }
 }
